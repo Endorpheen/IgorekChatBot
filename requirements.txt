@@ -4,7 +4,7 @@ aiohappyeyeballs==2.6.1
     # via
     #   -r requirements.in
     #   aiohttp
-aiohttp==3.12.15
+aiohttp==3.13.3
     # via
     #   -r requirements.in
     #   langchain-community
@@ -56,9 +56,7 @@ frozenlist==1.7.0
     #   aiohttp
     #   aiosignal
 greenlet==3.2.4
-    # via
-    #   -r requirements.in
-    #   sqlalchemy
+    # via -r requirements.in
 h11==0.16.0
     # via
     #   -r requirements.in
@@ -243,15 +241,12 @@ tqdm==4.67.1
 typing-extensions==4.15.0
     # via
     #   -r requirements.in
-    #   aiosignal
-    #   anyio
     #   fastapi
     #   langchain-core
     #   openai
     #   pydantic
     #   pydantic-core
     #   sqlalchemy
-    #   starlette
     #   typing-inspect
     #   typing-inspection
 typing-inspect==0.9.0
