@@ -113,7 +113,7 @@ langchain-text-splitters==0.3.11
     # via
     #   -r requirements.in
     #   langchain
-langsmith==0.4.31
+langsmith==0.6.3
     # via
     #   -r requirements.in
     #   langchain
@@ -267,6 +267,8 @@ urllib3==2.5.0
     # via
     #   -r requirements.in
     #   requests
+uuid-utils==0.14.0
+    # via langsmith
 uvicorn==0.35.0
     # via -r requirements.in
 yarl==1.20.1
