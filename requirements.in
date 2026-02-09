@@ -23,7 +23,7 @@ langchain-community==0.3.30
 langchain-core==0.3.76
 langchain-openai==0.3.33
 langchain-text-splitters==0.3.11
-langsmith==0.4.31
+langsmith==0.6.3
 markdown-it-py==4.0.0
 marshmallow==3.26.1
 multidict==6.6.4
